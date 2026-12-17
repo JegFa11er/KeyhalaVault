@@ -1,0 +1,765 @@
+{
+  "sha": "9e4f512e45a2fdcec3b231ccaa6f2c6282b3d90a4adb2b910190ea6d9bd537b2",
+  "tree": [
+    {
+      "path": "Vault/1 Сеттинг/1 Божества/Великие великаны.md",
+      "type": "blob",
+      "sha": "b25181dae2c43baaeb1ad39fea9410f982b3e34e"
+    },
+    {
+      "path": "Vault/1 Сеттинг/1 Божества/Драконы.md",
+      "type": "blob",
+      "sha": "90cbe2b71857ec459984c930f8c0d41c79e77cdc"
+    },
+    {
+      "path": "Vault/1 Сеттинг/1 Божества/Основной пантеон богов.md",
+      "type": "blob",
+      "sha": "5e2df96b7a4ce9ebdfb387855f8228efe3141062"
+    },
+    {
+      "path": "Vault/1 Сеттинг/1 Божества/Смерть и ее хозяин.md",
+      "type": "blob",
+      "sha": "08c71a295dc0c2621cb2d5db23c14fc2a1a2879e"
+    },
+    {
+      "path": "Vault/1 Сеттинг/2 Эпохи/Судьба Юга/История последних пяти веков.md",
+      "type": "blob",
+      "sha": "6dea812208aaa2e5502f7c3dc153707328813412"
+    },
+    {
+      "path": "Vault/1 Сеттинг/2 Эпохи/Эпоха I. Эпоха творения.md",
+      "type": "blob",
+      "sha": "42ed2fb5f090793fe3d2c3e9676d3e5ec851def2"
+    },
+    {
+      "path": "Vault/1 Сеттинг/2 Эпохи/Эпоха II. Эпоха первых народов.md",
+      "type": "blob",
+      "sha": "cc7a3d50c65a6eb2184454925697d104217ff5aa"
+    },
+    {
+      "path": "Vault/1 Сеттинг/2 Эпохи/Эпоха III. Эпоха веры.md",
+      "type": "blob",
+      "sha": "4461b4db5cfef68df68568760794c70f5f20b822"
+    },
+    {
+      "path": "Vault/1 Сеттинг/2 Эпохи/Эпоха IV. Эпоха утраченного знания.md",
+      "type": "blob",
+      "sha": "2f7fc4a3d60778f6ea1db94b9923e789a10f508d"
+    },
+    {
+      "path": "Vault/1 Сеттинг/2 Эпохи/Эпоха V. Эпоха великого исхода.md",
+      "type": "blob",
+      "sha": "8d3e8a11618d310fa961a3f37b6048b35a528e90"
+    },
+    {
+      "path": "Vault/1 Сеттинг/2 Эпохи/Эпоха VI. Эпоха лагерей и великого договора.md",
+      "type": "blob",
+      "sha": "d3606dbdff72d55200be2d9277c761fa03ecade7"
+    },
+    {
+      "path": "Vault/1 Сеттинг/2 Эпохи/Эпоха VII. Эпоха городов государств.md",
+      "type": "blob",
+      "sha": "ca9ea2a455078ada60f821073ab3acd46daf3583"
+    },
+    {
+      "path": "Vault/1 Сеттинг/2 Эпохи/Эпоха VIII. Эпоха разломленного мира.md",
+      "type": "blob",
+      "sha": "2de0fcee0a403198957368bca7b7e637c26fefcc"
+    },
+    {
+      "path": "Vault/1 Сеттинг/3 Быт рас и народов/Без названия.md",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "Vault/1 Сеттинг/3 Быт рас и народов/Гномы и их быт.md",
+      "type": "blob",
+      "sha": "b93bac754b86f4745ab442776d05e3bbfa3b9d9e"
+    },
+    {
+      "path": "Vault/1 Сеттинг/3 Быт рас и народов/Дварфы и их быт.md",
+      "type": "blob",
+      "sha": "85e13a8fd08be0bc5d880f680b9f5c39a49ae1b0"
+    },
+    {
+      "path": "Vault/1 Сеттинг/3 Быт рас и народов/Дроу и их быт.md",
+      "type": "blob",
+      "sha": "8c1c5b576bccc246dd306c763938bf07415d54bc"
+    },
+    {
+      "path": "Vault/1 Сеттинг/3 Быт рас и народов/Зеленокожие и их быт.md",
+      "type": "blob",
+      "sha": "dc23248c709805d381e486a52db98c96ec62bb1f"
+    },
+    {
+      "path": "Vault/1 Сеттинг/3 Быт рас и народов/Пепельные люди и их быт.md",
+      "type": "blob",
+      "sha": "3ae9df0c65ea0f8cbc937a435a90174e42e5134a"
+    },
+    {
+      "path": "Vault/1 Сеттинг/3 Быт рас и народов/Полурослики и их быт.md",
+      "type": "blob",
+      "sha": "59bb0fae5c792e3bb5e4c5e13561019a22dfc064"
+    },
+    {
+      "path": "Vault/1 Сеттинг/3 Быт рас и народов/ССА и быт его жителей.md",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "Vault/1 Сеттинг/3 Быт рас и народов/Свадия и быт его жителей.md",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "Vault/1 Сеттинг/3 Быт рас и народов/Табакси и их быт.md",
+      "type": "blob",
+      "sha": "cca183102da5df681548ccbf55fe6d63d5c66692"
+    },
+    {
+      "path": "Vault/1 Сеттинг/4 Расы/Гномы и Полурослики.md",
+      "type": "blob",
+      "sha": "4846de24222c18c91081604e023e8bd780c26ad5"
+    },
+    {
+      "path": "Vault/1 Сеттинг/4 Расы/Дварфы.md",
+      "type": "blob",
+      "sha": "bb2e45b45a022f85ca42294eb8ea98e13bde8e6c"
+    },
+    {
+      "path": "Vault/1 Сеттинг/4 Расы/Дженази.md",
+      "type": "blob",
+      "sha": "df70ad892ea583fe6dc5cc946dcbffe0599b6dac"
+    },
+    {
+      "path": "Vault/1 Сеттинг/4 Расы/Драконорожденные.md",
+      "type": "blob",
+      "sha": "b24434b52af5f00d8064a87ea2fe9aef62ef78a0"
+    },
+    {
+      "path": "Vault/1 Сеттинг/4 Расы/Дроу.md",
+      "type": "blob",
+      "sha": "37baa192154addbd213cb6ac93392b884862a537"
+    },
+    {
+      "path": "Vault/1 Сеттинг/4 Расы/Импиды.md",
+      "type": "blob",
+      "sha": "f2b9b3e46ec80563832d2ddae36f1e7415db04c0"
+    },
+    {
+      "path": "Vault/1 Сеттинг/4 Расы/Кицуне.md",
+      "type": "blob",
+      "sha": "4cc20d8bfb2d753b65adcf7087f80185da65d8ae"
+    },
+    {
+      "path": "Vault/1 Сеттинг/4 Расы/Кобольды.md",
+      "type": "blob",
+      "sha": "8a6616d5d00071eccc32c520e96887ecb8fc1ea9"
+    },
+    {
+      "path": "Vault/1 Сеттинг/4 Расы/Кошачьи народы Табакси.md",
+      "type": "blob",
+      "sha": "76cc5c940ce91c22105db972dfd67ebfbca057e5"
+    },
+    {
+      "path": "Vault/1 Сеттинг/4 Расы/Люди.md",
+      "type": "blob",
+      "sha": "aaf08f4f15b6c0ff2ac838edf7f6c210f8f3c9f3"
+    },
+    {
+      "path": "Vault/1 Сеттинг/4 Расы/Орки и Полуорки.md",
+      "type": "blob",
+      "sha": "55426c9be24bc9985925f9c0ca68c700dbeaead8"
+    },
+    {
+      "path": "Vault/1 Сеттинг/4 Расы/Пепельные люди.md",
+      "type": "blob",
+      "sha": "6e66967dde7fdabc3337ad7350445230b0ed8983"
+    },
+    {
+      "path": "Vault/1 Сеттинг/4 Расы/Фирболги.md",
+      "type": "blob",
+      "sha": "f10f05064ca4bc4febf9a038edfcf36057cb3c16"
+    },
+    {
+      "path": "Vault/1 Сеттинг/4 Расы/Шифтеры.md",
+      "type": "blob",
+      "sha": "11420aeea250e976c73414975cd9177f08b427ae"
+    },
+    {
+      "path": "Vault/1 Сеттинг/4 Расы/Эльфы.md",
+      "type": "blob",
+      "sha": "91c83748ab8fd204201bca8ed3f372d652ce2cfc"
+    },
+    {
+      "path": "Vault/1 Сеттинг/Арты/4Расы.jpg",
+      "type": "blob",
+      "sha": "ec0ba5e67424432c78110e82d73dae184439bcef"
+    },
+    {
+      "path": "Vault/1 Сеттинг/Арты/ГномыиПолурослики.jpg",
+      "type": "blob",
+      "sha": "350dba5926b332a1029e74285d7e882ff041c8ac"
+    },
+    {
+      "path": "Vault/1 Сеттинг/Арты/Дварфы.jpg",
+      "type": "blob",
+      "sha": "cd8dbfd56d88c70ccc5d1ca95c4353c09887e2ee"
+    },
+    {
+      "path": "Vault/1 Сеттинг/Арты/Дегни.png",
+      "type": "blob",
+      "sha": "e28e3c0b4a94de0eb2e2d2f6faef5d9ab3f87ca0"
+    },
+    {
+      "path": "Vault/1 Сеттинг/Арты/Дженази.png",
+      "type": "blob",
+      "sha": "d2f57d3da4086036f8a03f1f9760b0bcedef4953"
+    },
+    {
+      "path": "Vault/1 Сеттинг/Арты/Дженази2.png",
+      "type": "blob",
+      "sha": "7635c583a0139a9ff6bf6880c5a8826a51143d74"
+    },
+    {
+      "path": "Vault/1 Сеттинг/Арты/Драконорожденные.jpg",
+      "type": "blob",
+      "sha": "a232e21357a96709f501e130586220c4b754a60d"
+    },
+    {
+      "path": "Vault/1 Сеттинг/Арты/Дроу.jpg",
+      "type": "blob",
+      "sha": "b2e4fd3e66c9f6a7a2580da7bbdcd8b8bef3f0c0"
+    },
+    {
+      "path": "Vault/1 Сеттинг/Арты/Импид фулл.jpg",
+      "type": "blob",
+      "sha": "1b968b1833e967c9cb60dc0dd11dfe663afdf9d8"
+    },
+    {
+      "path": "Vault/1 Сеттинг/Арты/Импиды.jpg",
+      "type": "blob",
+      "sha": "543b65ce4b0a5b3524faf1e22c2d6c9e86c4493f"
+    },
+    {
+      "path": "Vault/1 Сеттинг/Арты/Историческийтаймлайнмира.jpg",
+      "type": "blob",
+      "sha": "4cd3a2f2f0de62a34f2138ab02eae8b35e583077"
+    },
+    {
+      "path": "Vault/1 Сеттинг/Арты/Кицуне.jpg",
+      "type": "blob",
+      "sha": "8d8e26406ce83e93ca49086becb85bbb6c525504"
+    },
+    {
+      "path": "Vault/1 Сеттинг/Арты/Кобольды.jpg",
+      "type": "blob",
+      "sha": "478d84cdd31dae48fd47f50687e9baefc19003ba"
+    },
+    {
+      "path": "Vault/1 Сеттинг/Арты/КошачьинародыТабакси.jpg",
+      "type": "blob",
+      "sha": "a56a02880c7380641b5e78fd851698119bd2d607"
+    },
+    {
+      "path": "Vault/1 Сеттинг/Арты/Крилл.png",
+      "type": "blob",
+      "sha": "1db17215255b10b7e92321afc90e95fdfd0d7a0d"
+    },
+    {
+      "path": "Vault/1 Сеттинг/Арты/Леонин.jpg",
+      "type": "blob",
+      "sha": "6f3f7aaf6e16e41ccf9121910ec9c8b51f99cc09"
+    },
+    {
+      "path": "Vault/1 Сеттинг/Арты/Люди.png",
+      "type": "blob",
+      "sha": "d870e02002d65e651593c905e5cb4299d07463c0"
+    },
+    {
+      "path": "Vault/1 Сеттинг/Арты/Магия-ДиалогсПервоосновой.png",
+      "type": "blob",
+      "sha": "08eec4ce8d50e8321c315586a32daecff0ea302b"
+    },
+    {
+      "path": "Vault/1 Сеттинг/Арты/ОркииПолуорки.jpg",
+      "type": "blob",
+      "sha": "f8747231fd3902df73a29b56a5d7216d8dc04631"
+    },
+    {
+      "path": "Vault/1 Сеттинг/Арты/Основнойпантеонбогов.jpg",
+      "type": "blob",
+      "sha": "4f94cebc44f34c5dc50d16bf65b741e3755f5872"
+    },
+    {
+      "path": "Vault/1 Сеттинг/Арты/Пепельныелюди.png",
+      "type": "blob",
+      "sha": "210cc502e32e671a699e963864a83689393a7916"
+    },
+    {
+      "path": "Vault/1 Сеттинг/Арты/Полурослик.jpg",
+      "type": "blob",
+      "sha": "729038e53807778d25c518630d83826d0ea70182"
+    },
+    {
+      "path": "Vault/1 Сеттинг/Арты/СнежныйЭльф.jpg",
+      "type": "blob",
+      "sha": "286fdf5adcb5332cf6dbe2f9afa520042ee9652f"
+    },
+    {
+      "path": "Vault/1 Сеттинг/Арты/Утхал.png",
+      "type": "blob",
+      "sha": "f7262a9d679eac048dc26eb8452eae81af89b8e2"
+    },
+    {
+      "path": "Vault/1 Сеттинг/Арты/Фирболги.jpg",
+      "type": "blob",
+      "sha": "57e334d747eede3039a53c1ec19524cc6cda2e15"
+    },
+    {
+      "path": "Vault/1 Сеттинг/Арты/Хосе.png",
+      "type": "blob",
+      "sha": "7bb830f5c7fa8fedd401b8a8bb93ea076c6deb4e"
+    },
+    {
+      "path": "Vault/1 Сеттинг/Арты/Хроникиосколковфонк.png",
+      "type": "blob",
+      "sha": "29999e183e40613db4c6053ecda9d83724728550"
+    },
+    {
+      "path": "Vault/1 Сеттинг/Арты/Хроникиосколковфонс.jpg",
+      "type": "blob",
+      "sha": "a4258ffa4d3f0c3e1188b2cf81350933c5e718b3"
+    },
+    {
+      "path": "Vault/1 Сеттинг/Арты/Хроникиосколковфонт.png",
+      "type": "blob",
+      "sha": "b7278423e1e98e13176ecf6cad80365d2f38f0a7"
+    },
+    {
+      "path": "Vault/1 Сеттинг/Арты/Шифтер фулл.jpg",
+      "type": "blob",
+      "sha": "892ee06079740a22b0276933b4b6f6f24067c338"
+    },
+    {
+      "path": "Vault/1 Сеттинг/Арты/Шифтеры.jpg",
+      "type": "blob",
+      "sha": "9ca8f9c379aee94e3256bd170bab0cb9039ff01e"
+    },
+    {
+      "path": "Vault/1 Сеттинг/Арты/Эльфы.png",
+      "type": "blob",
+      "sha": "f9e53ceeae77dbe795e37977b07d5162246cbf93"
+    },
+    {
+      "path": "Vault/1 Сеттинг/Исторический таймлайн мира.md",
+      "type": "blob",
+      "sha": "cd40df898a081da6f3e0adb78f45c4c6eff463fd"
+    },
+    {
+      "path": "Vault/1 Сеттинг/Магия - Диалог с первоосновой.md",
+      "type": "blob",
+      "sha": "9b02efcab46b402d49b68bf38364417489aa22d8"
+    },
+    {
+      "path": "Vault/1 Сеттинг/Некромантия и воскрешение.md",
+      "type": "blob",
+      "sha": "3b708b5c341e505a80c2e5977fa7709cec4d508d"
+    },
+    {
+      "path": "Vault/1 Сеттинг/Языки.md",
+      "type": "blob",
+      "sha": "7511290f5642a0ac976a102f343a4bbbb6cf1568"
+    },
+    {
+      "path": "Vault/2 Континенты/Арты/Белые утесы.png",
+      "type": "blob",
+      "sha": "7de3323aa14d57fb2491700e4d462c89c00b2e8a"
+    },
+    {
+      "path": "Vault/2 Континенты/Арты/Клаусет.png",
+      "type": "blob",
+      "sha": "e65283fed91e215ee5e5736307761e33d88b9d9e"
+    },
+    {
+      "path": "Vault/2 Континенты/Арты/Пепельный человек.png",
+      "type": "blob",
+      "sha": "210cc502e32e671a699e963864a83689393a7916"
+    },
+    {
+      "path": "Vault/2 Континенты/Арты/ССА.png",
+      "type": "blob",
+      "sha": "dc0cc5c3feeec5b36c2ce9f8511a4586f24c9935"
+    },
+    {
+      "path": "Vault/2 Континенты/Валторн/Земли Валторна.md",
+      "type": "blob",
+      "sha": "b4866586cdb8b6df9d075c65af46f41e0bc0828c"
+    },
+    {
+      "path": "Vault/2 Континенты/Кейхала/(Спойлер) Заметки о ССА (черновик).md",
+      "type": "blob",
+      "sha": "dfd023de2089f18a172241715de6798eec479686"
+    },
+    {
+      "path": "Vault/2 Континенты/Кейхала/(Спойлер) Заметки о Свадии (Черновик).md",
+      "type": "blob",
+      "sha": "742b5925aa733823b7e8ff274f81e58c20de88c1"
+    },
+    {
+      "path": "Vault/2 Континенты/Кейхала/1 Кейхала.md",
+      "type": "blob",
+      "sha": "175aa55f3b0b7beb1ba4c52bd04e091587bd0233"
+    },
+    {
+      "path": "Vault/2 Континенты/Кейхала/Геополитика континента.md",
+      "type": "blob",
+      "sha": "4d0ac9abdbaeeb6af22967a9e0205da89aaab477"
+    },
+    {
+      "path": "Vault/2 Континенты/Кейхала/Дварфийские кланы.md",
+      "type": "blob",
+      "sha": "f3100704261592cc1c8489cf1f8df8cdeb476a9d"
+    },
+    {
+      "path": "Vault/2 Континенты/Кейхала/Пепельный мор.md",
+      "type": "blob",
+      "sha": "16eff5612213413dae91ffcfe861a4ea217705f5"
+    },
+    {
+      "path": "Vault/2 Континенты/Кейхала/Подземья Кейхалы.md",
+      "type": "blob",
+      "sha": "e0ebc84d013c64983a55ce8151490124491d5800"
+    },
+    {
+      "path": "Vault/2 Континенты/Кейхала/Раскол магов.md",
+      "type": "blob",
+      "sha": "4a8695b23b4bb00c787c802f14c507c34ae5fa84"
+    },
+    {
+      "path": "Vault/2 Континенты/Кейхала/Священные леса.md",
+      "type": "blob",
+      "sha": "904ccd8e91b162643d8ac0cbde8353f3bf234d77"
+    },
+    {
+      "path": "Vault/2 Континенты/Пустыня Самара/1 Пустыня Самара.md",
+      "type": "blob",
+      "sha": "8828e826129590f273b4b5e5935bfe5fd5b1b3c4"
+    },
+    {
+      "path": "Vault/2 Континенты/Ссылки/Ездовые животные.md",
+      "type": "blob",
+      "sha": "dccd10206fb7a4f48930a4dc022d34c3befed9bd"
+    },
+    {
+      "path": "Vault/3 Города/Арты/Гесденбург.jpg",
+      "type": "blob",
+      "sha": "c7e54bce419008b3ee0d1237ae108a3be4691f75"
+    },
+    {
+      "path": "Vault/3 Города/Арты/Имарес.jpg",
+      "type": "blob",
+      "sha": "be14badf8e61bd67a5b3e2af6a92d3c7eec61c1a"
+    },
+    {
+      "path": "Vault/3 Города/Арты/Ишут гора.png",
+      "type": "blob",
+      "sha": "3bdc6f38495a7a8110a70f9e915b2638e97d8c65"
+    },
+    {
+      "path": "Vault/3 Города/Арты/Кираж.png",
+      "type": "blob",
+      "sha": "ab8b77afa0456196a0855c062d1d701d0c8bbc60"
+    },
+    {
+      "path": "Vault/3 Города/Арты/Клаусет.jpg",
+      "type": "blob",
+      "sha": "6ec3813a8068f50dabadccc1f16fdecdc6445cf6"
+    },
+    {
+      "path": "Vault/3 Города/Арты/Навех.jpg",
+      "type": "blob",
+      "sha": "ea12bfcbd19df5f100bd64a065b68c350f378ce1"
+    },
+    {
+      "path": "Vault/3 Города/Арты/Нул.jpg",
+      "type": "blob",
+      "sha": "9be0347205c5569a6e6b96d0e78bab6da5b503d0"
+    },
+    {
+      "path": "Vault/3 Города/Валторн/Королевство Валторн.md",
+      "type": "blob",
+      "sha": "eae159bf7b5fb9f035044bcd1307c0cdb78beeea"
+    },
+    {
+      "path": "Vault/3 Города/Валторн/Пепельные земли.md",
+      "type": "blob",
+      "sha": "815788b8c599df42103b28b0af552a568df6f07b"
+    },
+    {
+      "path": "Vault/3 Города/Пустыня/Ишут Гора.md",
+      "type": "blob",
+      "sha": "41b47c81f1f76d5161fd47663fe58b62a8982e72"
+    },
+    {
+      "path": "Vault/3 Города/Пустыня/Кираж.md",
+      "type": "blob",
+      "sha": "44fb807c5818deb252154497921cc8283a274da3"
+    },
+    {
+      "path": "Vault/3 Города/ССА/Академия Иннополис.md",
+      "type": "blob",
+      "sha": "28152fc2bcf2d0dee44afed357405392bea1dea2"
+    },
+    {
+      "path": "Vault/3 Города/ССА/Гесденбург.md",
+      "type": "blob",
+      "sha": "8511c5e4d547cf688a0f93f731b2ecb6e8247654"
+    },
+    {
+      "path": "Vault/3 Города/ССА/Дарк.md",
+      "type": "blob",
+      "sha": "e9f097abb0b3b232563da80d2c9ee2d6ecf8a8c6"
+    },
+    {
+      "path": "Vault/3 Города/ССА/Клан железного кулака.md",
+      "type": "blob",
+      "sha": "4f1e0e8bc4fa3e062a8fbed0fff665f82f422e61"
+    },
+    {
+      "path": "Vault/3 Города/ССА/Норт.md",
+      "type": "blob",
+      "sha": "171851b8dd700e2a1a5cea535b14a6d07e710553"
+    },
+    {
+      "path": "Vault/3 Города/ССА/Нул.md",
+      "type": "blob",
+      "sha": "1e6d1a38175ce80c3bed14ade02d2da45fe07c7a"
+    },
+    {
+      "path": "Vault/3 Города/Свадия/Имарес.md",
+      "type": "blob",
+      "sha": "595f1447e4bc2c884b7a11d96a3552a6868a7c3a"
+    },
+    {
+      "path": "Vault/3 Города/Свадия/Клан каменной чаши.md",
+      "type": "blob",
+      "sha": "9079d035e57f4d2af3dcf5123390f5712aa86040"
+    },
+    {
+      "path": "Vault/3 Города/Свадия/Клаусет.md",
+      "type": "blob",
+      "sha": "d44a0ed47a7a6512ea2f4bfea3882655b79780e7"
+    },
+    {
+      "path": "Vault/3 Города/Свадия/Навех.md",
+      "type": "blob",
+      "sha": "20cedd5178964eb21a79e332fe5095a00bbd8428"
+    },
+    {
+      "path": "Vault/Арты персонажей/БорейДукас.png",
+      "type": "blob",
+      "sha": "09598820dc2b200476af3b43143c0c2927a9e154"
+    },
+    {
+      "path": "Vault/Арты персонажей/ВолкандеИдальго.jpg",
+      "type": "blob",
+      "sha": "ad4acbfb92de8f487f1c2717ca1ff639d2135a1e"
+    },
+    {
+      "path": "Vault/Арты персонажей/ГертрудафонГесден.jpg",
+      "type": "blob",
+      "sha": "aec34416cb6ded7e976d8a9af4957cd305441081"
+    },
+    {
+      "path": "Vault/Арты персонажей/КьяраФетц.jpg",
+      "type": "blob",
+      "sha": "1c89515da60fc0009a8e0eff105306090d01f588"
+    },
+    {
+      "path": "Vault/Арты персонажей/МайвардФетц.jpg",
+      "type": "blob",
+      "sha": "0c89f6c7c178ebb7bdeba53bd3043a7dbdf47558"
+    },
+    {
+      "path": "Vault/Арты персонажей/РомчикнаАэме.png",
+      "type": "blob",
+      "sha": "c227ec7997d84c5783a9d20242155dbef37fa9c9"
+    },
+    {
+      "path": "Vault/Арты персонажей/Тобиас.jpg",
+      "type": "blob",
+      "sha": "d76494cfc67339678d03625d874a22f57fe1c43f"
+    },
+    {
+      "path": "Vault/Арты персонажей/Фьялла.png",
+      "type": "blob",
+      "sha": "23f704388ce2c7a038bcede9c4cb25b495906e6d"
+    },
+    {
+      "path": "Vault/Арты персонажей/Чеши.jpg",
+      "type": "blob",
+      "sha": "580968f7a3f70f4d4b15207de3bccd5d6af1d90f"
+    },
+    {
+      "path": "Vault/Дегни ик.png",
+      "type": "blob",
+      "sha": "6f27032d1ed6d6d73766dd38b290481715b62e52"
+    },
+    {
+      "path": "Vault/Карты/Валторн.png",
+      "type": "blob",
+      "sha": "16d569a54f7102ca8d655902d9fa2f3b5a5bbdbd"
+    },
+    {
+      "path": "Vault/Карты/Карта мира.md",
+      "type": "blob",
+      "sha": "a0719555527876fdf9ffbb3e70c4b7bf4db72723"
+    },
+    {
+      "path": "Vault/Карты/Картамира.png",
+      "type": "blob",
+      "sha": "0fb5d1aee69802ec120787a3dec2421d4358751d"
+    },
+    {
+      "path": "Vault/Карты/Кейхала.png",
+      "type": "blob",
+      "sha": "ef50eaf3612618975ed5473900ff511c2f19c453"
+    },
+    {
+      "path": "Vault/Карты/ПустыняСамара.png",
+      "type": "blob",
+      "sha": "1d65ab12593bb2eaf6f7f5739d454cf95a41e209"
+    },
+    {
+      "path": "Vault/Клякса таймлайн.png",
+      "type": "blob",
+      "sha": "5baece8282ebda5c8d1edfd2b2fb17233498269f"
+    },
+    {
+      "path": "Vault/Крилл ик.png",
+      "type": "blob",
+      "sha": "d2aaf333c5087acd61010d5ad19cf56c581a0dfa"
+    },
+    {
+      "path": "Vault/Локации/Кейхала/Гнилое Брюхо.md",
+      "type": "blob",
+      "sha": "b4f96c32f3e8990c142b60e6cffc4fe2049307cc"
+    },
+    {
+      "path": "Vault/Локации/Пустыня Самара/Белые утесы.md",
+      "type": "blob",
+      "sha": "b6b1b6cb80b2099f26cea1dc8af59eead9f38376"
+    },
+    {
+      "path": "Vault/Норт порт.jpg",
+      "type": "blob",
+      "sha": "a051849e1a8e5cc302d767551b0b57bd73ec1629"
+    },
+    {
+      "path": "Vault/Норт.jpg",
+      "type": "blob",
+      "sha": "3738ca113c8e14b1f62e41659d57cc1ef7e52c74"
+    },
+    {
+      "path": "Vault/Персонажи/Арты/Торговыйпуть.png",
+      "type": "blob",
+      "sha": "456520f5699ffbb72a8c621a6b93a85cc68960d8"
+    },
+    {
+      "path": "Vault/Персонажи/Кейхала/ССА/Гесденбург/Варго Медный.md",
+      "type": "blob",
+      "sha": "629801664074a1d9f851471ee3906c0c71f0e127"
+    },
+    {
+      "path": "Vault/Персонажи/Кейхала/ССА/Гесденбург/Гертруда фон Гесден.md",
+      "type": "blob",
+      "sha": "7c75a1a8b41f94d3016a1637c9eac0badaf20626"
+    },
+    {
+      "path": "Vault/Персонажи/Кейхала/ССА/Гесденбург/Йохан Бауэр.md",
+      "type": "blob",
+      "sha": "c7094e5d0a056b657567800e6924d52173115519"
+    },
+    {
+      "path": "Vault/Персонажи/Кейхала/ССА/Дарк/Борей Дукас.md",
+      "type": "blob",
+      "sha": "2ccc90d5508f8d6ee7e74e3578cd7819583f7044"
+    },
+    {
+      "path": "Vault/Персонажи/Кейхала/ССА/Нул/Тобиас.md",
+      "type": "blob",
+      "sha": "4a718d308baf6b5ad323b4d76645e78245835a70"
+    },
+    {
+      "path": "Vault/Персонажи/Кейхала/ССА/Нул/Эдрик Вальд.md",
+      "type": "blob",
+      "sha": "83284c7ce72cb34f48bfc360caeabbc5e2479a60"
+    },
+    {
+      "path": "Vault/Персонажи/Кейхала/Свадия/Клаусет/Луис Вольтемаде.md",
+      "type": "blob",
+      "sha": "66bf6ecc9cfe9afeb8dd62d53c8a215cdc8fa8da"
+    },
+    {
+      "path": "Vault/Персонажи/Кейхала/Свадия/Кьяра Фетц.md",
+      "type": "blob",
+      "sha": "c27d3f4d9ed898049021a49ad405e8acf2128996"
+    },
+    {
+      "path": "Vault/Персонажи/Кейхала/Свадия/Майвард Фетц.md",
+      "type": "blob",
+      "sha": "8e52ff410e602622d52dd10302138f4405359a8c"
+    },
+    {
+      "path": "Vault/Персонажи/Кейхала/Свадия/Фьялла.md",
+      "type": "blob",
+      "sha": "a5a6fec817c3caa8c942deb729b2cdad064d86a0"
+    },
+    {
+      "path": "Vault/Персонажи/Пустыня Самара/де Идальго/Валерия де Идальго.md",
+      "type": "blob",
+      "sha": "43ff8fea7ebddb2b3374b446741c1ce999d4ee85"
+    },
+    {
+      "path": "Vault/Персонажи/Пустыня Самара/де Идальго/Волкан де Идальго.md",
+      "type": "blob",
+      "sha": "ab30359787e1c984fd426c50bf39666c6af84dd7"
+    },
+    {
+      "path": "Vault/Персонажи/Пустыня Самара/де Идальго/Гохан де Идальго.md",
+      "type": "blob",
+      "sha": "1fe0cb4d1d3d139b36f9b63346c1ecbf194afaba"
+    },
+    {
+      "path": "Vault/Персонажи/Пустыня Самара/де Идальго/Леандро де Идальго.md",
+      "type": "blob",
+      "sha": "ada5c8deaf2fa7dac8df2db0addf4c9bee424263"
+    },
+    {
+      "path": "Vault/Персонажи/Ромчик на Аэме.md",
+      "type": "blob",
+      "sha": "1e0ab75ed2dc455c3492090c6bea567c4f1c3744"
+    },
+    {
+      "path": "Vault/Персонажи/Чеши.md",
+      "type": "blob",
+      "sha": "6c426c16c034ac3f3abeecd21bfcc46d12bcbd83"
+    },
+    {
+      "path": "Vault/Утхал ик.png",
+      "type": "blob",
+      "sha": "eb492d00a135992f88bf30fb77562fec77ca3f08"
+    },
+    {
+      "path": "Vault/Хосе ик.jpg",
+      "type": "blob",
+      "sha": "b9c5f9a54b408fb6fefe5901b8c1206195529869"
+    },
+    {
+      "path": "Vault/Хроники осколков.md",
+      "type": "blob",
+      "sha": "114a7e8b32489653904cd24b41ca3c62968c240e"
+    }
+  ]
+}
