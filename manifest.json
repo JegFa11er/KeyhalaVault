@@ -1,15 +1,15 @@
 {
-  "sha": "9e4f512e45a2fdcec3b231ccaa6f2c6282b3d90a4adb2b910190ea6d9bd537b2",
+  "sha": "0d2a76b0882702b4acefe8bdb483ca0d3e1ba920f16790ad1c9ad455e933fd4d",
   "tree": [
     {
       "path": "Vault/1 Сеттинг/1 Божества/Великие великаны.md",
       "type": "blob",
-      "sha": "b25181dae2c43baaeb1ad39fea9410f982b3e34e"
+      "sha": "888bbef96e1538ca71b71e6173c81ad6cac06dba"
     },
     {
       "path": "Vault/1 Сеттинг/1 Божества/Драконы.md",
       "type": "blob",
-      "sha": "90cbe2b71857ec459984c930f8c0d41c79e77cdc"
+      "sha": "152fa5e19d066d2be050e84878a2ae6c72e46142"
     },
     {
       "path": "Vault/1 Сеттинг/1 Божества/Основной пантеон богов.md",
@@ -29,7 +29,7 @@
     {
       "path": "Vault/1 Сеттинг/2 Эпохи/Эпоха I. Эпоха творения.md",
       "type": "blob",
-      "sha": "42ed2fb5f090793fe3d2c3e9676d3e5ec851def2"
+      "sha": "699b02fb93c93199e33f8f35cd6993fb9c1261fc"
     },
     {
       "path": "Vault/1 Сеттинг/2 Эпохи/Эпоха II. Эпоха первых народов.md",
@@ -59,12 +59,12 @@
     {
       "path": "Vault/1 Сеттинг/2 Эпохи/Эпоха VII. Эпоха городов государств.md",
       "type": "blob",
-      "sha": "ca9ea2a455078ada60f821073ab3acd46daf3583"
+      "sha": "31e98798b1c18c7ebc17b09bec90940bc74d2a96"
     },
     {
       "path": "Vault/1 Сеттинг/2 Эпохи/Эпоха VIII. Эпоха разломленного мира.md",
       "type": "blob",
-      "sha": "2de0fcee0a403198957368bca7b7e637c26fefcc"
+      "sha": "42c0a0fbeb4c16219f95d69bd6348da7b949ba19"
     },
     {
       "path": "Vault/1 Сеттинг/3 Быт рас и народов/Без названия.md",
@@ -89,7 +89,7 @@
     {
       "path": "Vault/1 Сеттинг/3 Быт рас и народов/Зеленокожие и их быт.md",
       "type": "blob",
-      "sha": "dc23248c709805d381e486a52db98c96ec62bb1f"
+      "sha": "1e6b907e0c5fb1fc4cefc61f018f784a9eb6bdfb"
     },
     {
       "path": "Vault/1 Сеттинг/3 Быт рас и народов/Пепельные люди и их быт.md",
@@ -124,7 +124,7 @@
     {
       "path": "Vault/1 Сеттинг/4 Расы/Дварфы.md",
       "type": "blob",
-      "sha": "bb2e45b45a022f85ca42294eb8ea98e13bde8e6c"
+      "sha": "fa27293da845eb46b79fa6c5c9b5e85bba0e33d6"
     },
     {
       "path": "Vault/1 Сеттинг/4 Расы/Дженази.md",
@@ -154,7 +154,7 @@
     {
       "path": "Vault/1 Сеттинг/4 Расы/Кобольды.md",
       "type": "blob",
-      "sha": "8a6616d5d00071eccc32c520e96887ecb8fc1ea9"
+      "sha": "b88197b4d991e0c635578f5933eab2105782e60c"
     },
     {
       "path": "Vault/1 Сеттинг/4 Расы/Кошачьи народы Табакси.md",
@@ -354,17 +354,17 @@
     {
       "path": "Vault/1 Сеттинг/Исторический таймлайн мира.md",
       "type": "blob",
-      "sha": "cd40df898a081da6f3e0adb78f45c4c6eff463fd"
+      "sha": "6a06bee43a5afaec9e553e57e51cec1d86ea3817"
     },
     {
       "path": "Vault/1 Сеттинг/Магия - Диалог с первоосновой.md",
       "type": "blob",
-      "sha": "9b02efcab46b402d49b68bf38364417489aa22d8"
+      "sha": "77c5fdc99fc04580b2dd818ef4a8a08ef7d47513"
     },
     {
       "path": "Vault/1 Сеттинг/Некромантия и воскрешение.md",
       "type": "blob",
-      "sha": "3b708b5c341e505a80c2e5977fa7709cec4d508d"
+      "sha": "be4b61413d5aed69e592994fa830b9864ea4e29c"
     },
     {
       "path": "Vault/1 Сеттинг/Языки.md",
@@ -394,7 +394,7 @@
     {
       "path": "Vault/2 Континенты/Валторн/Земли Валторна.md",
       "type": "blob",
-      "sha": "b4866586cdb8b6df9d075c65af46f41e0bc0828c"
+      "sha": "c33732e47bcac0c1f519bd9c7063375e3a342302"
     },
     {
       "path": "Vault/2 Континенты/Кейхала/(Спойлер) Заметки о ССА (черновик).md",
@@ -439,7 +439,7 @@
     {
       "path": "Vault/2 Континенты/Кейхала/Священные леса.md",
       "type": "blob",
-      "sha": "904ccd8e91b162643d8ac0cbde8353f3bf234d77"
+      "sha": "da0bcccae486fbe4b00eab6b8b5085955d6ca9ea"
     },
     {
       "path": "Vault/2 Континенты/Пустыня Самара/1 Пустыня Самара.md",
@@ -504,7 +504,7 @@
     {
       "path": "Vault/3 Города/Пустыня/Кираж.md",
       "type": "blob",
-      "sha": "44fb807c5818deb252154497921cc8283a274da3"
+      "sha": "582f23e217adb5b9c7a0b5857df2fe022ddc4143"
     },
     {
       "path": "Vault/3 Города/ССА/Академия Иннополис.md",
@@ -514,7 +514,7 @@
     {
       "path": "Vault/3 Города/ССА/Гесденбург.md",
       "type": "blob",
-      "sha": "8511c5e4d547cf688a0f93f731b2ecb6e8247654"
+      "sha": "867bdb95dc4f52d71d5c58ffceafeccf78bbd26f"
     },
     {
       "path": "Vault/3 Города/ССА/Дарк.md",
@@ -674,17 +674,17 @@
     {
       "path": "Vault/Персонажи/Кейхала/ССА/Гесденбург/Гертруда фон Гесден.md",
       "type": "blob",
-      "sha": "7c75a1a8b41f94d3016a1637c9eac0badaf20626"
+      "sha": "bac9e0f5280718c18b8e6b16617d563cfe533926"
     },
     {
       "path": "Vault/Персонажи/Кейхала/ССА/Гесденбург/Йохан Бауэр.md",
       "type": "blob",
-      "sha": "c7094e5d0a056b657567800e6924d52173115519"
+      "sha": "4ac8ff0033a014d69dda0a388d8062039fbc24bb"
     },
     {
       "path": "Vault/Персонажи/Кейхала/ССА/Дарк/Борей Дукас.md",
       "type": "blob",
-      "sha": "2ccc90d5508f8d6ee7e74e3578cd7819583f7044"
+      "sha": "3ead07cef5de70f6f9534e96508a34d061b08579"
     },
     {
       "path": "Vault/Персонажи/Кейхала/ССА/Нул/Тобиас.md",
@@ -699,7 +699,7 @@
     {
       "path": "Vault/Персонажи/Кейхала/Свадия/Клаусет/Луис Вольтемаде.md",
       "type": "blob",
-      "sha": "66bf6ecc9cfe9afeb8dd62d53c8a215cdc8fa8da"
+      "sha": "1eb148680bf6312a3e3e94e56437bd81204c21ea"
     },
     {
       "path": "Vault/Персонажи/Кейхала/Свадия/Кьяра Фетц.md",
@@ -759,7 +759,7 @@
     {
       "path": "Vault/Хроники осколков.md",
       "type": "blob",
-      "sha": "114a7e8b32489653904cd24b41ca3c62968c240e"
+      "sha": "7e29d0401c896a210fcf9c04ccc6a8e868375a22"
     }
   ]
 }
